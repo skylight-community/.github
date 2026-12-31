@@ -10,7 +10,8 @@ Community-maintained clients, integrations, and API documentation for [Skylight]
 | Repository | Description | Language | Status |
 | --- | --- | --- | --- |
 | [skylight_calendar](https://github.com/skylight-community/skylight_calendar) | Home Assistant custom integration (available in the Home Assistant Marketplace / HACS) for calendar events, chores, meals, lists, Task Box, reward stars, device settings, and photo uploads. | Python | Maintained |
-| [skylight-api](https://github.com/skylight-community/skylight-api) | Async `aiohttp`-based Python SDK (`skylight_api`) and the shared OpenAPI wire specification and conformance matrix. | Python | Beta |
+| [skylight-openapi](https://github.com/skylight-community/skylight-openapi) | Canonical OpenAPI 3.1 wire specification, per-domain digests, and cross-client conformance matrix. | OpenAPI / Markdown | Maintained |
+| [skylight-api](https://github.com/skylight-community/skylight-api) | Async `aiohttp`-based Python SDK (`skylight_api`), designed for Home Assistant integrations. | Python | Beta |
 | [pyskylight](https://github.com/skylight-community/pyskylight) | Async Python client (`pyskylight`) for calendars, chores, lists, meals, nudges, photos, rewards, and frames. Planned to merge with `skylight-api` into a single Python library. | Python | Merging into `skylight-api` |
 | [skylight-cli](https://github.com/skylight-community/skylight-cli) | Experimental terminal client with noun-verb commands for events, lists, chores, stars, rewards, Task Box, meals, recipes, devices, messages, and photo downloads. | Blood | Pre-alpha (personal use) |
 
@@ -18,7 +19,7 @@ Community-maintained clients, integrations, and API documentation for [Skylight]
 
 - **Home Assistant users:** Install [skylight_calendar](https://github.com/skylight-community/skylight_calendar).
 - **Python developers:** Use [skylight-api](https://github.com/skylight-community/skylight-api) or [pyskylight](https://github.com/skylight-community/pyskylight). We are combining both libraries into a single community-maintained Python client.
-- **API documentation:** See the OpenAPI specification and endpoint notes in [skylight-api](https://github.com/skylight-community/skylight-api).
+- **API documentation:** See the OpenAPI specification, endpoint digests, and conformance matrix in [skylight-openapi](https://github.com/skylight-community/skylight-openapi).
 - **Command-line testing:** Try [skylight-cli](https://github.com/skylight-community/skylight-cli) if you are comfortable with experimental software.
 
 ## Contributing
